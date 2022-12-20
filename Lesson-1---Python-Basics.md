@@ -1,6 +1,9 @@
 # Lesson 1 - Python Basics #
+December 20, 2022
+```python
+#2022.12.20_python-into-lesson.py
+#This lesson assumes the reader has some experience in another language (usually Java) already. 
 
->>> ```python
 #this is a comment
 
 """
