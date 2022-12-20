@@ -123,4 +123,5 @@ print("You entered:" + myString)
 myNum = int(input("Enter a number: "))
 print(myString + 1) #If you did not cast to int, myNum would still be a string, and the character "1" would be appended to whatever you inputted.
 ```
+### Challenge 1.1: Tic-tac-toe
 Lesson by Lily and Aidan.
