@@ -1,6 +1,6 @@
 # Lesson 1 - Python Basics #
 
-```python
+>>> ```python
 #this is a comment
 
 """
