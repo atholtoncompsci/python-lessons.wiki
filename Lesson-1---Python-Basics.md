@@ -1,4 +1,3 @@
-# Lesson 1 - Python Basics #
 December 20, 2022
 Download this file from the python-lessons repository.
 ```python
