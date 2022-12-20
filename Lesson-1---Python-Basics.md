@@ -1,5 +1,6 @@
 # Lesson 1 - Python Basics #
 December 20, 2022
+Download this file from the python-lessons repository.
 ```python
 #2022.12.20_python-into-lesson.py
 #This lesson assumes the reader has some experience in another language (usually Java) already. 
@@ -122,3 +123,4 @@ print("You entered:" + myString)
 myNum = int(input("Enter a number: "))
 print(myString + 1) #If you did not cast to int, myNum would still be a string, and the character "1" would be appended to whatever you inputted.
 ```
+Lesson by Lily and Aidan.
