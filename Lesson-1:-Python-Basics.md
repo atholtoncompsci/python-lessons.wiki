@@ -1,6 +1,6 @@
 December 20, 2022
 
-Download this file from the python-lessons repository.
+Download all files from the python-lessons repository.
 ```python
 #2022.12.20_python-into-lesson.py
 #This lesson assumes the reader has some experience in another language (usually Java) already. 
